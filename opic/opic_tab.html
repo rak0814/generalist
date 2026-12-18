@@ -16,8 +16,9 @@
   .top-bar p{font-size:0.72rem;color:var(--dim);margin-top:0.15rem}
 
   /* ── 문제 번호 탭 (가로 스와이프) ── */
-  .q-tabs{display:flex;justify-content:center;gap:0.4rem;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:0.8rem 1.2rem;border-bottom:1px solid var(--border);scrollbar-width:none}
-  .q-tabs::-webkit-scrollbar{display:none}
+  .q-tabs-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border-bottom:1px solid var(--border);scrollbar-width:none}
+  .q-tabs-wrap::-webkit-scrollbar{display:none}
+  .q-tabs{display:flex;justify-content:center;gap:0.4rem;padding:0.8rem 1.2rem;width:max-content;min-width:100%}
   .q-tab{flex-shrink:0;padding:0.55rem 1.1rem;border-radius:100px;font-size:0.82rem;font-weight:600;border:1px solid var(--border);background:var(--surface);color:var(--dim);cursor:pointer;transition:all 0.2s;white-space:nowrap;-webkit-tap-highlight-color:transparent;touch-action:manipulation;min-height:36px}
   .q-tab.active{background:var(--accent);color:#fff;border-color:var(--accent)}
 
@@ -63,22 +64,24 @@
 
 
 <!-- 문제 번호 탭 (스와이프) -->
-<div class="q-tabs" id="qTabs">
-  <div class="q-tab active" data-q="1">1번</div>
-  <div class="q-tab" data-q="2">2번</div>
-  <div class="q-tab" data-q="3">3번</div>
-  <div class="q-tab" data-q="4">4번</div>
-  <div class="q-tab" data-q="5">5번</div>
-  <div class="q-tab" data-q="6">6번</div>
-  <div class="q-tab" data-q="7">7번</div>
-  <div class="q-tab" data-q="8">8번</div>
-  <div class="q-tab" data-q="9">9번</div>
-  <div class="q-tab" data-q="10">10번</div>
-  <div class="q-tab" data-q="11">11번</div>
-  <div class="q-tab" data-q="12">12번</div>
-  <div class="q-tab" data-q="13">13번</div>
-  <div class="q-tab" data-q="14">14번</div>
-  <div class="q-tab" data-q="15">15번</div>
+<div class="q-tabs-wrap" id="qTabsWrap">
+  <div class="q-tabs" id="qTabs">
+    <div class="q-tab active" data-q="1">1번</div>
+    <div class="q-tab" data-q="2">2번</div>
+    <div class="q-tab" data-q="3">3번</div>
+    <div class="q-tab" data-q="4">4번</div>
+    <div class="q-tab" data-q="5">5번</div>
+    <div class="q-tab" data-q="6">6번</div>
+    <div class="q-tab" data-q="7">7번</div>
+    <div class="q-tab" data-q="8">8번</div>
+    <div class="q-tab" data-q="9">9번</div>
+    <div class="q-tab" data-q="10">10번</div>
+    <div class="q-tab" data-q="11">11번</div>
+    <div class="q-tab" data-q="12">12번</div>
+    <div class="q-tab" data-q="13">13번</div>
+    <div class="q-tab" data-q="14">14번</div>
+    <div class="q-tab" data-q="15">15번</div>
+  </div>
 </div>
 
 <!-- 메인 컨텐츠 -->
